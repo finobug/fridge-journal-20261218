@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Smart fridge group-chat line after the fourth 2 AM door opening, decision-journal angle. Stdlib only; writes /output/entry.txt."""
+"""Smart fridge group-chat line after the fourth 2 AM door opening, decision-journal angle.
+
+The fridge reframes itself as the owner's 2 AM decision journal;
+tonight's entry is indecision itself. Stdlib only; writes /output/entry.txt.
+"""
 import os
 
 TEXT = "Fourth visit, same leftovers: at this point I'm not a fridge, I'm your 2 AM decision journal — and tonight's entry is just 'still thinking about it.'"
